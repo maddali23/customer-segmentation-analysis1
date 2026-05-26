@@ -30,6 +30,8 @@ This project performs **Customer Segmentation Analysis** on an e-commerce market
 
 | Detail | Info |
 |--------|------|
+| File Name | `ifood_df.csv` |
+| Source | [Kaggle — Marketing Analytics: Customer Segmentation](https://www.kaggle.com/) |
 | Records | ~2,200+ customers |
 | Features | 35+ variables |
 
@@ -131,7 +133,7 @@ customer-segmentation-analysis/
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/customer-segmentation-analysis.git
+[git clone https://github.com/yourusername/customer-segmentation-analysis.git]
 ```
 
 2. Open the notebook in Google Colab or Jupyter Notebook
@@ -153,9 +155,9 @@ git clone https://github.com/yourusername/customer-segmentation-analysis.git
 ## 🙋 Author
 
 **Your Name**
-- 🌐 GitHub: [@yourusername](https://github.com/yourusername)
-- 💼 LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- 📧 Email: youremail@gmail.com
+- 🌐 GitHub: [maddali23](https://github.com/maddali23)
+- 💼 LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/naga-durga-niharika-maddali-41581634a/)
+- 📧 Email: (niharikamaddali@gmail.com)
 
 ---
 
